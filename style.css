@@ -1,0 +1,45 @@
+:root{--brand:#0f5b4a;--brand-dark:#0a3f33;--accent:#e8a33d;--ink:#152420;--muted:#5d6b66;--paper:#f7f6f2;--card:#fff;--line:#e2e0d8}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif;-webkit-text-size-adjust:100%}
+a{color:var(--brand)}
+.wrap{max-width:680px;margin:0 auto;padding:0 16px 40px}
+header.site{background:#fff;border-bottom:1px solid var(--line)}
+header.site .in{max-width:680px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;font-size:16px}
+.mark{width:28px;height:28px;border-radius:8px;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700}
+.nav{font-size:13.5px;color:var(--brand);text-decoration:none;font-weight:600}
+h1{font-size:24px;line-height:1.4;margin:18px 0 6px;font-weight:700}
+h2{font-size:17px;margin:22px 0 8px;font-weight:700}
+p{margin:0 0 12px}
+.lead{color:var(--muted);font-size:15px;margin:0 0 16px}
+.btn{display:block;text-align:center;text-decoration:none;background:var(--accent);color:#2c1c00;font-weight:700;font-size:16px;padding:13px 16px;border-radius:11px;margin:12px 0}
+.btn.ghost{background:var(--brand);color:#fff}
+.chip{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:4px 10px;white-space:nowrap}
+.chip.open{background:#e3f2ec;color:#0b5544}
+.chip.inv{background:#fdf1d8;color:#7a5310}
+ul.tools{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+ul.tools li a{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:inherit}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.name{font-weight:700;font-size:15.5px}
+.small{font-size:12.5px;color:var(--muted);margin-top:2px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:14px 0}
+.panel p:last-child{margin-bottom:0}
+.panel .row{margin-bottom:10px}
+.kaf{background:linear-gradient(160deg,var(--brand),var(--brand-dark));color:#fff;border-radius:16px;padding:18px;margin:22px 0}
+.kaf .kbrand{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.kaf .kmark{width:28px;height:28px;border-radius:8px;background:var(--accent);color:#2c1c00;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px}
+.kaf .kname{font-weight:700;font-size:16px}
+.kaf p{color:#dbeae5;font-size:14px;margin:0 0 12px}
+.kaf .btn{margin:0}
+.kaf .meta{font-size:12.5px;color:#cfe2dc;text-align:center;margin:10px 0 0}
+.honest{background:#eef3f0;border:1px solid #d8e3de;border-radius:14px;padding:16px;margin:14px 0}
+.honest h2{margin:0 0 8px;font-size:16px}
+.honest ul{margin:0;padding:0 18px 0 0;font-size:14px;color:#33443e}
+.honest li{margin-bottom:6px}
+.honest li:last-child{margin-bottom:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;padding:0;list-style:none}
+.chips a{display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px;text-decoration:none;color:var(--ink)}
+.src{font-size:12px;color:var(--muted);margin:10px 0 0;word-break:break-all}
+footer.site{margin-top:26px;border-top:1px solid var(--line);padding-top:14px;font-size:12.5px;color:#8b968f;line-height:1.8}
+footer.site a{color:#6f7a74}
